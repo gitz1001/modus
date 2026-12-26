@@ -1,0 +1,22 @@
+{
+  "id": "/",
+  "name": "Modus",
+  "short_name": "Modus",
+  "description": "Tatlong mensahe ang dumating. Maloloko ka ba?",
+  "lang": "fil",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#1c3fd0",
+  "theme_color": "#1c3fd0",
+  "categories": ["education", "games"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "/icons/screen-1.png", "sizes": "540x1080", "type": "image/png", "form_factor": "narrow" },
+    { "src": "/icons/screen-2.png", "sizes": "540x1080", "type": "image/png", "form_factor": "narrow" }
+  ]
+}

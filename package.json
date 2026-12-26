@@ -1,0 +1,2 @@
+{ "name": "modus", "version": "0.1.0", "private": true, "type": "module",
+  "scripts": { "build": "node tools/stamp.mjs", "start": "node tools/stamp.mjs && node tools/serve.mjs" } }
