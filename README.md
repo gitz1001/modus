@@ -4,7 +4,8 @@ An installable, offline scam-awareness game in Taglish. Plain HTML, CSS and Java
 
     public/index.html       page shell
     public/app.js           game engine, saved progress, install offer
-    public/content.js       stories, twists and quiz messages (edit this to add a modus)
+    public/content.js       stories, events, twists and quiz messages (edit this to add a modus)
+    public/gabay.html       sourced guide to 12 modus
     public/app.css          styles
     public/privacy.html     privacy page
     public/sw.js            offline copy
@@ -15,6 +16,11 @@ An installable, offline scam-awareness game in Taglish. Plain HTML, CSS and Java
 Run it: `npm start`, then open http://localhost:4173
 
 After any change, run `npm run build`. Vercel does this by itself. Players get the new version the next time they open the app.
+
+## Events
+A story with `during: 'job'` interrupts that chat as a notification. A step can be a chat, a page
+(`view: 'web'`) or a call (`view: 'call'`). Use only made-up brands and `.example` addresses, and never
+add a text field: pages that look like phishing can get the whole site blocked by browsers.
 
 ## Security
 - No accounts, inputs, database, analytics, cookies or API keys.

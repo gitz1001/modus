@@ -1,6 +1,6 @@
 /* The two lines below are written by tools/stamp.mjs. Do not edit them by hand. */
-const VERSION = 'c156747734';
-const FILES = ["/","/app.css","/app.js","/content.js","/fonts/bowlby-one-latin-400-normal.woff2","/fonts/figtree-latin-wght-normal.woff2","/fonts/peso.woff2","/icons/apple-180.png","/icons/icon-192.png","/icons/icon-512.png","/icons/maskable-512.png","/manifest.webmanifest","/privacy.html"];
+const VERSION = 'bfe4b237e0';
+const FILES = ["/","/app.css","/app.js","/content.js","/fonts/bowlby-one-latin-400-normal.woff2","/fonts/figtree-latin-wght-normal.woff2","/fonts/peso.woff2","/gabay.html","/icons/apple-180.png","/icons/icon-192.png","/icons/icon-512.png","/icons/maskable-512.png","/manifest.webmanifest","/privacy.html"];
 
 const CACHE = 'modus-' + VERSION;
 
