@@ -1,6 +1,6 @@
 /* The two lines below are written by tools/stamp.mjs. Do not edit them by hand. */
-const VERSION = '21a234e625';
-const FILES = ["/","/app.css","/app.js","/content.js","/fonts/bowlby-one-latin-400-normal.woff2","/fonts/figtree-latin-wght-normal.woff2","/fonts/peso.woff2","/gabay.html","/icons/apple-180.png","/icons/icon-192.png","/icons/icon-512.png","/icons/maskable-512.png","/manifest.webmanifest","/privacy.html"];
+const VERSION = 'f50090849a';
+const FILES = ["/","/app.css","/fonts/bowlby-one-latin-400-normal.woff2","/fonts/figtree-latin-wght-normal.woff2","/fonts/peso.woff2","/gabay.html","/game.css","/game.js","/icons/apple-180.png","/icons/icon-192.png","/icons/icon-512.png","/icons/maskable-512.png","/img/A.webp","/img/K.webp","/img/bell.webp","/img/box.jpg","/img/cards.jpg","/img/coin.webp","/img/d_asul.webp","/img/d_berde.webp","/img/d_dilaw.webp","/img/d_pula.webp","/img/d_puti.webp","/img/d_rosas.webp","/img/emerald.webp","/img/hero.jpg","/img/hook.jpg","/img/hub.jpg","/img/kid.jpg","/img/mango.webp","/img/parol.webp","/img/ron.jpg","/img/ruby.webp","/img/shot.jpg","/img/wall.jpg","/manifest.webmanifest","/privacy.html"];
 
 const CACHE = 'modus-' + VERSION;
 

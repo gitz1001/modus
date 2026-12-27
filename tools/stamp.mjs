@@ -2,7 +2,7 @@
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 const root = new URL('../public/', import.meta.url);
-const skip = /^(sw\.js|fonts\/LICENSE\.txt|icons\/screen-.*)$/;
+const skip = /^(sw\.js|fonts\/LICENSE\.txt|icons\/screen-.*|img\/share\.jpg)$/;
 const files = readdirSync(root, { recursive: true, withFileTypes: true })
   .filter(d => d.isFile())
   .map(d => (d.parentPath + '/' + d.name).replaceAll('\\', '/').split('/public/').pop().replace(/^\/+/, '').replaceAll('//', '/'))
