@@ -5,7 +5,7 @@ import { extname, join, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root = process.env.ROOT || fileURLToPath(new URL('../public', import.meta.url));
 const rules = JSON.parse(await readFile(new URL('../vercel.json', import.meta.url))).headers;
-const type = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.webmanifest': 'application/manifest+json', '.txt': 'text/plain' };
+const type = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.webmanifest': 'application/manifest+json', '.txt': 'text/plain', '.json': 'application/json' };
 const port = +process.argv[2] || 4173;
 createServer(async (req, res) => {
   const path = normalize(new URL(req.url, 'http://x').pathname).replaceAll('\\', '/');

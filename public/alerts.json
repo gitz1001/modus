@@ -1,0 +1,45 @@
+{
+"new": [
+{
+ "date": "2026-12-24",
+ "title": "Video call na gawa ng AI",
+ "text": "May mga na-hack na account na ginagamit para sa video call na may pekeng mukha ng may-ari. Sa isang kaso, ₱17,000 ang hiningi para sa emergency habang katabi mismo ng tinawagan ang totoong may-ari.",
+ "do": "Ibaba ang tawag at tawagan ang dati niyang number.",
+ "source": "Manila Times",
+ "url": "https://www.manilatimes.net/2026/12/24/news/national/deepfake-scam-drive-pushed/2497121"
+},
+{
+ "date": "2026-12-23",
+ "title": "Tawag na ang uso, hindi na text",
+ "text": "3.4 milyong scam call ang naitala ngayong 2026, mula 300,000 noong nakaraang taon. Madalas silang magpanggap na taga-bangko na may alok na mas mataas na credit limit, o nananakot.",
+ "do": "Huwag magbigay ng detalye sa tawag. Ikaw ang tumawag sa number na nasa card o app.",
+ "source": "Abante Tonite",
+ "url": "https://tnt.abante.com.ph/2026/12/23/call-scams-sa-pinas-pumalo-sa-3-4m-ngayong-2026-de-guzman/news/"
+},
+{
+ "date": "2026-12-05",
+ "title": "Kinokopyang boses ng kamag-anak",
+ "text": "Nagbabala ang PNP sa mga tawag na gumagamit ng boses na ginaya ng AI. Kunwari ay may emergency para magpadala ka agad. Ilang segundo lang ng boses ang kailangan para makagaya.",
+ "do": "Mag-usap ang pamilya ng isang tanong na kayo lang ang makakasagot.",
+ "source": "Daily Tribune",
+ "url": "https://tribune.net.ph/2026/12/05/pnp-be-wary-of-ai-budol-modus"
+},
+{
+ "date": "2026-12-04",
+ "title": "Mga modus ngayong Pasko",
+ "text": "Pekeng online shop, seller at delivery, trabaho, pautang, biyahe at donasyon ang ilan sa listahan ng CICC at Scam Watch Pilipinas. 58% ng mga reklamo tuwing holiday ay tungkol sa pamimili.",
+ "do": "Magbayad lang sa loob ng app ng tindahan. Tumawag sa 1326 kung naloko ka.",
+ "source": "Philippine News Agency",
+ "url": "https://www.pna.gov.ph/article/cicc-scam-watch-ph-team-up-vs-12-holiday-online-scams"
+},
+{
+ "date": "2026-11-25",
+ "title": "Pekeng text sa totoong thread ng bangko",
+ "text": "Pumapasok ang pekeng text sa mismong usapan ninyo ng bangko, kaya mukhang totoo. May link itong papunta sa pekeng website.",
+ "do": "Huwag pindutin ang link kahit nasa totoong thread. Buksan ang app mismo.",
+ "source": "DZRH",
+ "url": "https://campaignsms.com/pnp-warns-of-scammers-infiltrating-legitimate-bank-text-message-threads-dzrh/"
+}
+],
+"old": [{"id": "delivery", "title": "Pekeng delivery text"}, {"id": "thread", "title": "Text sa loob ng totoong thread"}, {"id": "tawag", "title": "Tawag mula sa \"bangko\""}, {"id": "task", "title": "Task job"}, {"id": "seller", "title": "Pekeng online seller"}, {"id": "mule", "title": "Pahiram ng account"}, {"id": "scatter", "title": "Pekeng scatter at \"sure win\""}, {"id": "cashout", "title": "Pa-cash out sa iyo"}, {"id": "investment", "title": "Investment na sigurado ang kita"}, {"id": "love", "title": "Love scam"}, {"id": "loan", "title": "Pekeng pautang"}, {"id": "kamag-anak", "title": "Kamag-anak na may bagong number"}, {"id": "booking", "title": "Pekeng resort at ticket"}, {"id": "bawi", "title": "Magbabawi raw ng pera mo"}]
+}

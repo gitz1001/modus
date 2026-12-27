@@ -1,6 +1,6 @@
 /* The two lines below are written by tools/stamp.mjs. Do not edit them by hand. */
-const VERSION = '1e9e6b4289';
-const FILES = ["/","/app.css","/fonts/bowlby-one-latin-400-normal.woff2","/fonts/figtree-latin-wght-normal.woff2","/fonts/peso.woff2","/gabay.html","/game.css","/game.js","/icons/apple-180.png","/icons/icon-192.png","/icons/icon-512.png","/icons/maskable-512.png","/img/A.webp","/img/K.webp","/img/bell.webp","/img/box.jpg","/img/cards.jpg","/img/coin.webp","/img/d_asul.webp","/img/d_berde.webp","/img/d_dilaw.webp","/img/d_pula.webp","/img/d_puti.webp","/img/d_rosas.webp","/img/emerald.webp","/img/hero.jpg","/img/hook.jpg","/img/hub.jpg","/img/kid.jpg","/img/mango.webp","/img/parol.webp","/img/ron.jpg","/img/ruby.webp","/img/shot.jpg","/img/wall.jpg","/manifest.webmanifest","/privacy.html"];
+const VERSION = '2aa70659ab';
+const FILES = ["/","/alerts.json","/app.css","/fonts/bowlby-one-latin-400-normal.woff2","/fonts/figtree-latin-wght-normal.woff2","/fonts/peso.woff2","/gabay.html","/game.css","/game.js","/icons/apple-180.png","/icons/icon-192.png","/icons/icon-512.png","/icons/maskable-512.png","/img/A.webp","/img/K.webp","/img/bell.webp","/img/box.jpg","/img/cards.jpg","/img/coin.webp","/img/d_asul.webp","/img/d_berde.webp","/img/d_dilaw.webp","/img/d_pula.webp","/img/d_puti.webp","/img/d_rosas.webp","/img/emerald.webp","/img/hero.jpg","/img/hook.jpg","/img/hub.jpg","/img/kid.jpg","/img/mango.webp","/img/p_ayuda.jpg","/img/p_doble.jpg","/img/p_task.jpg","/img/parol.webp","/img/ron.jpg","/img/ruby.webp","/img/shot.jpg","/img/wall.jpg","/manifest.webmanifest","/privacy.html"];
 
 const CACHE = 'modus-' + VERSION;
 
@@ -22,6 +22,10 @@ self.addEventListener('activate', e => e.waitUntil((async () => {
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  // Alerts are the one file that must be fresh. Offline, the last copy is used.
+  if (url.pathname === '/alerts.json') return e.respondWith(caches.open(CACHE).then(c =>
+    fetch(url.pathname, { cache: 'no-cache', signal: AbortSignal.timeout(6000) }).then(r => { if (!r.ok) throw 0; c.put('/alerts.json', r.clone()); return r; })
+      .catch(() => c.match('/alerts.json'))));
   e.respondWith(caches.open(CACHE)
     .then(c => c.match(e.request, { ignoreSearch: true }))
     .then(hit => hit || fetch(e.request)));
