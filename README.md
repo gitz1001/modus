@@ -19,7 +19,8 @@ The earlier chat-and-quiz version is on the branch `chat-version`.
 
 Run it: `npm start`, then open http://localhost:4173
 
-After any change, run `npm run build`. Vercel does this by itself. Players get the new version the next time they open the app.
+After any change, run `npm run build`. Vercel does this by itself. An open app switches to the new version at
+a quiet moment (opening screen, lock screen or in the background) and keeps the player's progress.
 
 ## Changing the story
 `talk` in `game.js` holds every conversation, `plan` says what arrives each day, and `story()` writes the ending.

@@ -318,5 +318,11 @@ function boot(){
 }
 document.addEventListener('visibilitychange',()=>{if(document.hidden)save()});addEventListener('pagehide',save);
 boot();
-if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
+/* updates: look for one whenever the app comes back, and switch at a quiet moment */
+if('serviceWorker'in navigator){
+ const sw=navigator.serviceWorker,had=!!sw.controller;let stale=0;
+ const swap=()=>{if(stale&&(document.hidden||S.scr==='intro'||S.scr==='lock')){stale=0;save();location.reload()}};
+ sw.register('/sw.js').then(r=>document.addEventListener('visibilitychange',()=>{if(document.hidden)swap();else r.update().catch(()=>{})})).catch(()=>{});
+ sw.addEventListener('controllerchange',()=>{if(had){stale=1;swap()}});
+}
 }
